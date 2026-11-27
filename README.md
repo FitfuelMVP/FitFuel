@@ -1,23 +1,27 @@
-# FitFuel – GitHub Pages Website
+# FitFuel – GitHub Pages MVP (mehrseitig)
 
-Responsive, static landing page for the FitFuel concept. Built with HTML, CSS and vanilla JavaScript.
+## Dateien
+- `index.html` – Startseite
+- `plan.html` – Fuel-Check (15 Sportarten, 12 Ziele, 8 Ernährungsweisen)
+- `rezepte.html` – Rezeptbibliothek mit 51 Gerichten, Filtern und Nährwerten
+- `timing.html` – Essen vor, während und nach dem Training
+- `einkauf.html` – Einkaufszettel mit Zutaten-Zusammenfassung
+- `tarife.html` – beispielhafte Tarifmodelle
+- `kontakt.html` – Calendly-Platzhalter und Pitch/Projektinformationen
+- `style.css`, `app.js`, `recipes-data.js`
 
-## Files
-- `index.html` – content and structure
-- `style.css` – responsive design and styling
-- `script.js` – mobile navigation and interactive Fuel-Check demo
+## GitHub Pages
+Alle Dateien in das Hauptverzeichnis (root) eures Repositorys hochladen. In Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save wählen.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository (e.g. `fitfuel`).
-2. Upload these three files to the repository's root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish and open the displayed website URL.
+## Calendly-Link ergänzen
+In `kontakt.html` den Platzhalter durch einen Calendly-Embed ersetzen. Calendly stellt unter Share/Einbetten den HTML-Code bereit. Alternativ kann ein Link auf eure persönliche Buchungsseite eingefügt werden.
 
+## Pitch-Video
+In `index.html` den Block `.video-placeholder` durch den YouTube-Embed-Code ersetzen (Teilen → Einbetten).
 
-## Before final presentation
-- Replace the Pitch-Video placeholder with your YouTube embed.
-- Add a real Calendly link if booking is part of the final concept.
-- Add an Impressum/privacy notice if the website is published publicly beyond the class demo.
-- Review the nutrition demo copy and avoid presenting it as professional medical nutrition advice.
+## Hinweise
+- Der Einkaufszettel wird lokal im Browser via `localStorage` gespeichert. Keine Anmeldung oder Datenbank.
+- Nährwerte sind Schätzwerte pro Portion und können je nach Marke, Menge und Zubereitung abweichen.
+- Allergene und Zertifizierungen müssen vor Veröffentlichung geprüft werden.
+- Tarife sind reine Konzeptpreise; es gibt keine Zahlungsfunktion.
+- Fuel-Check ist eine Demonstration, kein medizinischer oder individuell berechneter Ernährungsplan.
