@@ -1,27 +1,32 @@
-# FitFuel – GitHub Pages MVP (mehrseitig)
+# FitFuel – moderne mehrseitige Website
 
-## Dateien
-- `index.html` – Startseite
-- `plan.html` – Fuel-Check (15 Sportarten, 12 Ziele, 8 Ernährungsweisen)
-- `rezepte.html` – Rezeptbibliothek mit 51 Gerichten, Filtern und Nährwerten
-- `timing.html` – Essen vor, während und nach dem Training
-- `einkauf.html` – Einkaufszettel mit Zutaten-Zusammenfassung
-- `tarife.html` – beispielhafte Tarifmodelle
-- `kontakt.html` – Calendly-Platzhalter und Pitch/Projektinformationen
-- `style.css`, `app.js`, `recipes-data.js`
+## Seiten
+- `index.html` – längere Landingpage mit Produktnutzen, Funktionsvorschau, Rezeptteaser, Pitch-Video-Platzhalter und CTAs
+- `plan.html` – Fuel-Check mit 15 Sportarten, 12 Zielen und 4 Ernährungsweisen
+- `rezepte.html` – 15 ausgewählte Beispielgerichte mit Filtern, Nährwerten und Zutaten
+- `einkauf.html` – Einkaufszettel mit addierten Mengen gleicher Zutaten
+- `timing.html` – Mahlzeiten-Timing rund ums Training
+- `tarife.html` – konzeptionelle App-Tarife
+- `ueber-uns.html` – Mission und Projektteam
+- `faq.html` – häufige Fragen
+- `kontakt.html` – Calendly-Platzhalter
 
 ## GitHub Pages
-Alle Dateien in das Hauptverzeichnis (root) eures Repositorys hochladen. In Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save wählen.
+Alle Dateien in das Root-Verzeichnis eures Repositorys laden. In GitHub: Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
 
-## Calendly-Link ergänzen
-In `kontakt.html` den Platzhalter durch einen Calendly-Embed ersetzen. Calendly stellt unter Share/Einbetten den HTML-Code bereit. Alternativ kann ein Link auf eure persönliche Buchungsseite eingefügt werden.
+## Calendly
+In `kontakt.html` den Platzhalterbereich `.video-box` durch den von Calendly bereitgestellten Embed-Code ersetzen oder einen Link zur persönlichen Buchungsseite einfügen.
 
 ## Pitch-Video
-In `index.html` den Block `.video-placeholder` durch den YouTube-Embed-Code ersetzen (Teilen → Einbetten).
+In `index.html` den Platzhalterbereich `.video-box` durch den YouTube-Embed-Code ersetzen.
+
+## Rezept- und Nährwertdaten
+`recipes-data.js` enthält 15 Rezepte. Jede Rezeptportion ist mit konkreten Zutatenmengen hinterlegt. Die angezeigten Nährwerte sind Schätzwerte pro Portion und müssen vor einer Veröffentlichung mit verlässlichen Produktdaten bzw. einer Nährwertdatenbank validiert werden. Salz ist angegeben; Mikronährstoffe und Allergene sind nicht vollständig berechnet.
+
+## Einkaufszettel
+Die Einkaufsliste speichert die ausgewählten Rezepte lokal im Browser (`localStorage`). Zutaten mit identischem Namen und gleicher Einheit werden addiert. Es gibt keine Anmeldung, Cloud-Synchronisation oder Datenbank.
 
 ## Hinweise
-- Der Einkaufszettel wird lokal im Browser via `localStorage` gespeichert. Keine Anmeldung oder Datenbank.
-- Nährwerte sind Schätzwerte pro Portion und können je nach Marke, Menge und Zubereitung abweichen.
-- Allergene und Zertifizierungen müssen vor Veröffentlichung geprüft werden.
-- Tarife sind reine Konzeptpreise; es gibt keine Zahlungsfunktion.
-- Fuel-Check ist eine Demonstration, kein medizinischer oder individuell berechneter Ernährungsplan.
+- Die Tarife sind Konzeptpreise, kein aktives Abo.
+- Die Seite ist ein MVP und ersetzt keine individuelle medizinische oder ernährungswissenschaftliche Beratung.
+- Das Layout ist responsiv und für Desktop, Tablet und Smartphone ausgelegt.
